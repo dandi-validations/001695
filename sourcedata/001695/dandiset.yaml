@@ -1,0 +1,111 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Gonzalez, Joaquin; Voroslakos, Mihaly (2026) High-density extracellular
+  recordings (Neuropixels/SiNAPS) of Hippocampal-Cortical dynamics during spatial
+  behavior (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001695/draft
+contributor:
+- affiliation: []
+  email: joaqgonzar@gmail.com
+  identifier: 0000-0002-8721-4292
+  includeInCitation: true
+  name: Gonzalez, Joaquin
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- email: voroslakos@gmail.com
+  identifier: 0000-0002-1022-1355
+  includeInCitation: true
+  name: Voroslakos, Mihaly
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: RF1DA056394
+  identifier: https://ror.org/00fq5cm18
+  name: National Institute on Drug Abuse
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: P50MH132642
+  identifier: https://ror.org/04xeg9z08
+  name: National Institute of Mental Health
+  schemaKey: Organization
+- awardNumber: R01-MH139352
+  identifier: https://ror.org/04xeg9z08
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01MH122391
+  identifier: https://ror.org/04xeg9z08
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: U19NS107616
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: NS142069
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2026-01-13T19:21:35.207654+00:00'
+description: 'Overview This dataset provides high-density, simultaneous extracellular
+  recordings from the mouse hippocampal formation (DG, CA1, CA2, CA3) and the retrosplenial
+  cortex (RSC). The data captures large-scale neural dynamics across homecage rest,
+  spatial navigation, and sensory stimulation.
+
+
+  Methodology:
+
+  Probes: Recordings were performed using Neuropixels 2.0 (CA3, CA1, RSC) and 1024-channel
+  SiNAPS probes (DG, CA3, CA2, CA1).
+
+  Behavioral Paradigms: Neuropixels sessions include PRE-rest, Maze navigation (Novel
+  or 2-maze configurations), and POST-rest homecage recordings. A subset of animals
+  includes head-fixed odor stimulation.
+
+  SiNAPS sessions include High-density head-fixed recordings.
+
+
+  Data Included:
+
+  Sorted isolated units (Spikes).
+
+  Local Field Potentials (LFP), specifically including single-channel traces from
+  ripple-detection sites.
+
+  Behavioral tracking variables (position, velocity, sleep periods, sharp-wave ripple
+  times).
+
+
+  '
+ethicsApproval: []
+id: DANDI:001695/draft
+identifier: DANDI:001695
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001695/versions/draft/assets/
+name: High-density extracellular recordings (Neuropixels/SiNAPS) of Hippocampal-Cortical
+  dynamics during spatial behavior.
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/001695/draft
+version: draft
+wasGeneratedBy: []
